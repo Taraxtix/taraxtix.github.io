@@ -7,8 +7,7 @@ const fr = {
     },
     Education: {
         h1: "Formation",
-        Master2: "2026: Master 2 Informatique, spécialité ASPIC (Systèmes Autonomes, Perception, Interaction et Contrôle), Université de Bordeaux" +
-            " (En cours)",
+        Master2: "2026: Master 2 Informatique, spécialité ASPIC (Systèmes Autonomes, Perception, Interaction et Contrôle), Université de Bordeaux",
         License: "2024: Licence 3 Informatique, Université de Bordeaux",
         Bac: "2020: Baccalauréat Scientifique, spécialité Mathématiques, mention Très Bien, Lycée Jaufré Rudel, Blaye",
     },
@@ -70,7 +69,7 @@ const en = {
     },
     Education: {
         h1: "Education",
-        Master2: "2026: Master's degree in Computer Science, specialization ASPIC (Autonomous Systems, Perception, Interaction and Control), University of Bordeaux (Ongoing)",
+        Master2: "2026: Master's degree in Computer Science, specialization ASPIC (Autonomous Systems, Perception, Interaction and Control), University of Bordeaux",
         License: "2024: Bachelor's degree in Computer Science, University of Bordeaux",
         Bac: "2020: Scientific Baccalaureate, specialization in Mathematics, with highest honors, Lycée Jaufré Rudel, Blaye",
     },

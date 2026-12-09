@@ -14,6 +14,14 @@ const fr = {
     },
     ProfessionalExperience: {
         h1: "Expérience professionnelles",
+        TSN: {
+            title: "11/2026 - Présent: Ingénieur Etudes et Développement Logiciel chez Thales Services Numériques, Mérignac",
+            details: [
+                "Développement Node-RED",
+                "Développement Arduino",
+                "Intégration de solutions industrielles sur moyens de tests",
+            ],
+        },
         StageThales: {
             title: "04/2026 - 09/2026: Stage: \"Mise en place d'un driver mémoire en Rust pour un système d'exploitation aéronautique\" chez Thales AVS, Mérignac",
             details: [
@@ -68,6 +76,14 @@ const en = {
     },
     ProfessionalExperience: {
         h1: "Professional experience",
+        TSN: {
+            title: "11/2026 - Present: Software Design and Development Engineer at Thales Services Numériques, Mérignac",
+            details: [
+                "Node-RED development",
+                "Arduino development",
+                "Integration of industrial solutions into test benches",
+            ],
+        },
         StageThales: {
             title: "04/2026 - 09/2026: Internship: \"Implementation of a Rust memory driver for an aeronautical operating system\" at Thales AVS, Mérignac",
             details: [
@@ -112,7 +128,7 @@ export type Lang = 'fr' | 'en'
 export type LangText = {
     [key in Lang]: Translation
 }
-const langTexts: LangText = {'fr': fr, 'en': en}
+const langTexts: LangText = { 'fr': fr, 'en': en }
 
 export function getText(lang: Lang): Translation {
     return langTexts[lang];
